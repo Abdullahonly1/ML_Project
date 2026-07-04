@@ -1,0 +1,2 @@
+model,accuracy,train_time,inf_time_ms
+BiLSTM,0.5158181818181818,843.1617133617401,Medium
